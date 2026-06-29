@@ -1,0 +1,34 @@
+{
+  "description": "Typography tokens extracted from SAMI grant documents (84.327C)",
+  "fonts": {
+    "serif": {
+      "family": "Instrument Serif",
+      "weights": ["Regular", "Italic"],
+      "source": "Google Fonts",
+      "usage": "Display headings, pull quotes, organization name, formal documents"
+    },
+    "sans": {
+      "family": "Geist",
+      "weights": ["Regular", "SemiBold", "Bold"],
+      "source": "Vercel / Google Fonts",
+      "usage": "Body text, UI labels, navigation, captions"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": ["Regular", "Medium"],
+      "source": "Google Fonts / JetBrains",
+      "usage": "Data labels, metadata, codes, UEI numbers, technical fields"
+    }
+  },
+  "scale": {
+    "display-xl": { "font": "Instrument Serif", "size": "45px", "usage": "Hero / cover page title" },
+    "display-lg": { "font": "Instrument Serif Italic", "size": "21px", "color": "#1F4D3A", "usage": "Section headings" },
+    "display-md": { "font": "Instrument Serif", "size": "18.7px", "usage": "Subsection headings" },
+    "display-sm": { "font": "Instrument Serif", "size": "16.5px", "usage": "Document titles inline" },
+    "body-lg":    { "font": "Geist Regular", "size": "10.1px", "usage": "Primary body copy" },
+    "body-md":    { "font": "Geist Regular", "size": "9.4px",  "usage": "Secondary body, tables" },
+    "body-sm":    { "font": "Geist Regular", "size": "8.2px",  "usage": "Captions, footnotes" },
+    "label":      { "font": "Geist SemiBold", "size": "9.4px", "usage": "Labels, bold callouts" },
+    "meta":       { "font": "JetBrains Mono", "size": "7.9px", "usage": "Metadata, codes, identifiers" }
+  }
+}

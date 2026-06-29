@@ -1,0 +1,44 @@
+{
+  "brand": {
+    "name": "The Kes Foundation",
+    "description": "Color tokens extracted from SAMI grant documents (84.327C)"
+  },
+  "colors": {
+    "forest": {
+      "900": { "hex": "#0E3426", "rgb": "rgb(14, 52, 38)", "usage": "darkest background, deep accents" },
+      "800": { "hex": "#1F4D3A", "rgb": "rgb(31, 77, 58)", "usage": "primary brand green, headings on light" },
+      "700": { "hex": "#2D6A4E", "rgb": "rgb(45, 106, 78)", "usage": "interactive elements, links" }
+    },
+    "ink": {
+      "900": { "hex": "#1A1612", "rgb": "rgb(26, 22, 18)", "usage": "primary body text" },
+      "700": { "hex": "#3D3529", "rgb": "rgb(61, 53, 41)", "usage": "secondary text" }
+    },
+    "gold": {
+      "500": { "hex": "#C68B2D", "rgb": "rgb(198, 139, 45)", "usage": "accent, italic display text, highlights" },
+      "400": { "hex": "#C8A74B", "rgb": "rgb(200, 167, 75)", "usage": "decorative bars, dividers" }
+    },
+    "clay": {
+      "600": { "hex": "#C1382A", "rgb": "rgb(193, 56, 42)", "usage": "alert, emphasis" },
+      "700": { "hex": "#9D2E1F", "rgb": "rgb(157, 46, 31)", "usage": "dark alert" }
+    },
+    "indigo": {
+      "700": { "hex": "#2D3A6A", "rgb": "rgb(45, 58, 106)", "usage": "accent secondary" },
+      "600": { "hex": "#3C3480", "rgb": "rgb(60, 52, 128)", "usage": "accent secondary dark" }
+    },
+    "cream": {
+      "50":  { "hex": "#FAF5ED", "rgb": "rgb(250, 245, 237)", "usage": "page background, light surfaces" },
+      "100": { "hex": "#E4DED4", "rgb": "rgb(228, 222, 212)", "usage": "card backgrounds, subtle dividers" },
+      "200": { "hex": "#E3DAC7", "rgb": "rgb(227, 218, 199)", "usage": "borders, muted surfaces" },
+      "300": { "hex": "#D6CBB0", "rgb": "rgb(214, 203, 176)", "usage": "inactive states" }
+    }
+  },
+  "semantic": {
+    "background":   "#FAF5ED",
+    "surface":      "#E4DED4",
+    "text-primary": "#1A1612",
+    "text-secondary": "#6A5D4E",
+    "brand-primary": "#1F4D3A",
+    "brand-accent":  "#C68B2D",
+    "brand-link":    "#2D6A4E"
+  }
+}

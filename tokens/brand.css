@@ -1,0 +1,91 @@
+/* ============================================================
+   The Kes Foundation — Brand CSS Custom Properties
+   Extracted from SAMI grant documents (84.327C)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* --- Color: Forest (primary brand green) --- */
+  --color-forest-900: #0E3426;
+  --color-forest-800: #1F4D3A;
+  --color-forest-700: #2D6A4E;
+
+  /* --- Color: Ink (text) --- */
+  --color-ink-900: #1A1612;
+  --color-ink-700: #3D3529;
+  --color-ink-500: #6A5D4E;
+
+  /* --- Color: Gold (accent) --- */
+  --color-gold-500: #C68B2D;
+  --color-gold-400: #C8A74B;
+
+  /* --- Color: Clay (alert/emphasis) --- */
+  --color-clay-700: #9D2E1F;
+  --color-clay-600: #C1382A;
+
+  /* --- Color: Indigo (secondary accent) --- */
+  --color-indigo-700: #2D3A6A;
+  --color-indigo-600: #3C3480;
+
+  /* --- Color: Cream (backgrounds) --- */
+  --color-cream-50:  #FAF5ED;
+  --color-cream-100: #E4DED4;
+  --color-cream-200: #E3DAC7;
+  --color-cream-300: #D6CBB0;
+
+  /* --- Semantic tokens --- */
+  --bg:              var(--color-cream-50);
+  --surface:         var(--color-cream-100);
+  --border:          var(--color-cream-200);
+  --text:            var(--color-ink-900);
+  --text-muted:      var(--color-ink-500);
+  --brand:           var(--color-forest-800);
+  --brand-dark:      var(--color-forest-900);
+  --brand-light:     var(--color-forest-700);
+  --accent:          var(--color-gold-500);
+  --accent-muted:    var(--color-gold-400);
+  --link:            var(--color-forest-700);
+
+  /* --- Typography --- */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans:  'Geist', system-ui, sans-serif;
+  --font-mono:  'JetBrains Mono', 'Courier New', monospace;
+
+  /* --- Type scale --- */
+  --text-display-xl: 3rem;     /* 45px — hero/cover */
+  --text-display-lg: 1.5rem;   /* 21px — section headings */
+  --text-display-md: 1.25rem;  /* 18.7px — subsection */
+  --text-display-sm: 1.125rem; /* 16.5px — document inline */
+  --text-body-lg:    1rem;     /* body copy */
+  --text-body-md:    0.9rem;   /* secondary body */
+  --text-body-sm:    0.8rem;   /* captions */
+  --text-meta:       0.7rem;   /* mono metadata */
+}
+
+/* --- Base document styles --- */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  color: var(--brand);
+}
+
+h1 { font-size: var(--text-display-xl); }
+h2 { font-size: var(--text-display-lg); font-style: italic; }
+h3 { font-size: var(--text-display-md); }
+
+a { color: var(--link); }
+
+code, .meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+}
+
+.accent { color: var(--accent); font-style: italic; }
